@@ -770,6 +770,8 @@ Both STRIDE and DFDs are commonly part of a broader process, many of which have 
 
 [threatspec](https://threatspec.org/)
 
+[ThreatSutra](https://github.com/owaspcornucopia/ThreatSutra)
+
 [Threat Tiger](https://github.com/jozeta/threat-tiger)
 
 [threatware](https://github.com/samadhicsec/threatware)
